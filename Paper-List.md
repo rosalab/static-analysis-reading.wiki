@@ -7,3 +7,5 @@ List of current papers we are interested in reading:
 - [Frama-C A Software Analysis Perspective](https://link.springer.com/chapter/10.1007/978-3-642-33826-7_16)
 - [Ingredients of Operating System Correctness](https://formal.kastel.kit.edu/beckert/pub/embeddedworld2010.pdf)
 - [Data Flow Analysis: An Informal Introduction](https://clang.llvm.org/docs/DataFlowAnalysisIntro.html)
+- [Verifying the Verifier: eBPF Range Analysis Verification](https://harishankarv.github.io/assets/files/agni-cav23.pdf)
+- [Sound, precise, and fast abstract interpretation with tristate numbers](https://arxiv.org/pdf/2105.05398.pdf)
