@@ -5,3 +5,5 @@ List of current papers we are interested in reading:
 - [Scaling symbolic evaluation for automated verification of systems code with Serval](https://unsat.cs.washington.edu/papers/nelson-serval.pdf)
 - [RefinedC: automating the foundational verification of C code with refined ownership types](https://dl.acm.org/doi/10.1145/3453483.3454036)
 - [Frama-C A Software Analysis Perspective](https://link.springer.com/chapter/10.1007/978-3-642-33826-7_16)
+- [Ingredients of Operating System Correctness](https://formal.kastel.kit.edu/beckert/pub/embeddedworld2010.pdf)
+- [Data Flow Analysis: An Informal Introduction](https://clang.llvm.org/docs/DataFlowAnalysisIntro.html)
