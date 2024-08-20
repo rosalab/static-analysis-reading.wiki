@@ -1,6 +1,6 @@
 List of current papers we are interested in reading:
 
 - [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar.pdf)
-- [Specification and verification in the field: Applying formal methods to BPF just-in-time compilers in the Linux kernel
+- [Specification and verification in the field: Applying formal methods to BPF just-in-time compilers in the Linux kernel]
 (https://unsat.cs.washington.edu/papers/nelson-jitterbug.pdf)
 - [Scaling symbolic evaluation for automated verification of systems code with Serval](https://unsat.cs.washington.edu/papers/nelson-serval.pdf)
