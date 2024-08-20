@@ -10,3 +10,4 @@ List of current papers we are interested in reading:
 - [Verifying the Verifier: eBPF Range Analysis Verification](https://harishankarv.github.io/assets/files/agni-cav23.pdf)
 - [Sound, precise, and fast abstract interpretation with tristate numbers](https://arxiv.org/pdf/2105.05398.pdf)
 - [EXE: Automatically Generating Inputs of Death](https://css.csail.mit.edu/6.858/2020/readings/exe.pdf)
+- [Course Reading List](https://www.cs.ubc.ca/~mrg/cs513/2019-2/reading/ReadingList.html)
