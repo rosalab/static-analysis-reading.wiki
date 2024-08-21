@@ -12,3 +12,4 @@ List of current papers we are interested in reading:
 - [EXE: Automatically Generating Inputs of Death](https://css.csail.mit.edu/6.858/2020/readings/exe.pdf)
 - [Course Reading List](https://www.cs.ubc.ca/~mrg/cs513/2019-2/reading/ReadingList.html)
 - [Program Verification Course Page](https://courses.grainger.illinois.edu/CS476/fa2022/)
+- [Improving Indirect-Call Analysis in LLVM with Type and Data-Flow Co-Analysis](https://www.usenix.org/system/files/usenixsecurity24-liu-dinghao-improving.pdf)
