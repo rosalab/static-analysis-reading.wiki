@@ -13,3 +13,4 @@ List of current papers we are interested in reading:
 - [Course Reading List](https://www.cs.ubc.ca/~mrg/cs513/2019-2/reading/ReadingList.html)
 - [Program Verification Course Page](https://courses.grainger.illinois.edu/CS476/fa2022/)
 - [Improving Indirect-Call Analysis in LLVM with Type and Data-Flow Co-Analysis](https://www.usenix.org/system/files/usenixsecurity24-liu-dinghao-improving.pdf)
+- [Simple and Precise Static Analysis of Untrusted Linux Kernel Extensions](https://dl.acm.org/doi/10.1145/3314221.3314590)
