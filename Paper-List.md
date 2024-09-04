@@ -14,3 +14,4 @@ List of current papers we are interested in reading:
 - [Program Verification Course Page](https://courses.grainger.illinois.edu/CS476/fa2022/)
 - [Improving Indirect-Call Analysis in LLVM with Type and Data-Flow Co-Analysis](https://www.usenix.org/system/files/usenixsecurity24-liu-dinghao-improving.pdf)
 - [Simple and Precise Static Analysis of Untrusted Linux Kernel Extensions](https://dl.acm.org/doi/10.1145/3314221.3314590)
+- [SiliFuzz: Fuzzing CPUs by proxy](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/51d0986b48ce045b3412ca568a006cd4a5b8cb2f.pdf)
