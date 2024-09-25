@@ -1,11 +1,7 @@
 List of current papers we are interested in reading:
-
-- ~~[KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar.pdf)~~
 - [Specification and verification in the field: Applying formal methods to BPF just-in-time compilers in the Linux kernel](https://unsat.cs.washington.edu/papers/nelson-jitterbug.pdf)
 - [Scaling symbolic evaluation for automated verification of systems code with Serval](https://unsat.cs.washington.edu/papers/nelson-serval.pdf)
 - [RefinedC: automating the foundational verification of C code with refined ownership types](https://dl.acm.org/doi/10.1145/3453483.3454036)
-- ~~[Frama-C A Software Analysis Perspective](https://link.springer.com/chapter/10.1007/978-3-642-33826-7_16)~~
-- ~~[Ingredients of Operating System Correctness](https://formal.kastel.kit.edu/beckert/pub/embeddedworld2010.pdf)~~ :(
 - [Data Flow Analysis: An Informal Introduction](https://clang.llvm.org/docs/DataFlowAnalysisIntro.html)
 - [Verifying the Verifier: eBPF Range Analysis Verification](https://harishankarv.github.io/assets/files/agni-cav23.pdf)
 - [Sound, precise, and fast abstract interpretation with tristate numbers](https://arxiv.org/pdf/2105.05398.pdf)
@@ -14,4 +10,10 @@ List of current papers we are interested in reading:
 - [Program Verification Course Page](https://courses.grainger.illinois.edu/CS476/fa2022/)
 - [Improving Indirect-Call Analysis in LLVM with Type and Data-Flow Co-Analysis](https://www.usenix.org/system/files/usenixsecurity24-liu-dinghao-improving.pdf)
 - [Simple and Precise Static Analysis of Untrusted Linux Kernel Extensions](https://dl.acm.org/doi/10.1145/3314221.3314590)
-- ~~[SiliFuzz: Fuzzing CPUs by proxy](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/51d0986b48ce045b3412ca568a006cd4a5b8cb2f.pdf)~~
+
+
+Papers read:
+- [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar.pdf)
+- [Frama-C A Software Analysis Perspective](https://link.springer.com/chapter/10.1007/978-3-642-33826-7_16)
+- [SiliFuzz: Fuzzing CPUs by proxy](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/51d0986b48ce045b3412ca568a006cd4a5b8cb2f.pdf)
+- [Ingredients of Operating System Correctness](https://formal.kastel.kit.edu/beckert/pub/embeddedworld2010.pdf) :(
