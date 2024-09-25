@@ -12,8 +12,9 @@ List of current papers we are interested in reading:
 - [Simple and Precise Static Analysis of Untrusted Linux Kernel Extensions](https://dl.acm.org/doi/10.1145/3314221.3314590)
 
 
-Papers read:
+Papers read (or reading):
 - [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar.pdf)
 - [Frama-C A Software Analysis Perspective](https://link.springer.com/chapter/10.1007/978-3-642-33826-7_16)
 - [SiliFuzz: Fuzzing CPUs by proxy](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/51d0986b48ce045b3412ca568a006cd4a5b8cb2f.pdf)
 - [Ingredients of Operating System Correctness](https://formal.kastel.kit.edu/beckert/pub/embeddedworld2010.pdf) :(
+- [Data flow analysis: an informal introduction](https://clang.llvm.org/docs/DataFlowAnalysisIntro.html)
