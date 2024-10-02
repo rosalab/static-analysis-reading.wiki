@@ -2,7 +2,6 @@ List of current papers we are interested in reading:
 - [Specification and verification in the field: Applying formal methods to BPF just-in-time compilers in the Linux kernel](https://unsat.cs.washington.edu/papers/nelson-jitterbug.pdf)
 - [Scaling symbolic evaluation for automated verification of systems code with Serval](https://unsat.cs.washington.edu/papers/nelson-serval.pdf)
 - [RefinedC: automating the foundational verification of C code with refined ownership types](https://dl.acm.org/doi/10.1145/3453483.3454036)
-- [Data Flow Analysis: An Informal Introduction](https://clang.llvm.org/docs/DataFlowAnalysisIntro.html)
 - [Verifying the Verifier: eBPF Range Analysis Verification](https://harishankarv.github.io/assets/files/agni-cav23.pdf)
 - [Sound, precise, and fast abstract interpretation with tristate numbers](https://arxiv.org/pdf/2105.05398.pdf)
 - [EXE: Automatically Generating Inputs of Death](https://css.csail.mit.edu/6.858/2020/readings/exe.pdf)
