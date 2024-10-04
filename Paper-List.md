@@ -17,3 +17,5 @@ Papers read (or reading):
 - [SiliFuzz: Fuzzing CPUs by proxy](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/51d0986b48ce045b3412ca568a006cd4a5b8cb2f.pdf)
 - [Ingredients of Operating System Correctness](https://formal.kastel.kit.edu/beckert/pub/embeddedworld2010.pdf) :(
 - [Data flow analysis: an informal introduction](https://clang.llvm.org/docs/DataFlowAnalysisIntro.html)
+- [Industry Practice of Coverage-Guided Enterprise Linux Kernel
+Fuzzing](http://wingtecher.com/themes/WingTecherResearch/assets/papers/fse19-linux-kernel.pdf)
