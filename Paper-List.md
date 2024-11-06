@@ -21,3 +21,4 @@ Papers read (or reading):
 Fuzzing](http://wingtecher.com/themes/WingTecherResearch/assets/papers/fse19-linux-kernel.pdf)
 - [A Survey on Theorem Provers in Formal Methods](https://arxiv.org/pdf/1912.03028)
 - [Large Language Models for Code Analysis: Do LLMs Really Do Their Job?](https://www.usenix.org/system/files/usenixsecurity24-fang.pdf)
+- [Model Checking: Algorithmic Verification and Debugging](https://dl.acm.org/doi/pdf/10.1145/1592761.1592781)
