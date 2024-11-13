@@ -10,6 +10,7 @@ List of current papers we are interested in reading:
 - [Improving Indirect-Call Analysis in LLVM with Type and Data-Flow Co-Analysis](https://www.usenix.org/system/files/usenixsecurity24-liu-dinghao-improving.pdf)
 - [Simple and Precise Static Analysis of Untrusted Linux Kernel Extensions](https://dl.acm.org/doi/10.1145/3314221.3314590)
 - [SEIF: Augmented Symbolic Execution for Information Flow Verification](https://dl.acm.org/doi/pdf/10.1145/3623652.3623666)
+- [The Future of Computing: Logic or Biology](https://www.microsoft.com/en-us/research/uploads/prod/2016/12/The-Future-of-Computing.pdf)
 
 Papers read (or reading):
 - [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar.pdf)
