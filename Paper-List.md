@@ -9,7 +9,6 @@ List of current papers we are interested in reading:
 - [Program Verification Course Page](https://courses.grainger.illinois.edu/CS476/fa2022/)
 - [Improving Indirect-Call Analysis in LLVM with Type and Data-Flow Co-Analysis](https://www.usenix.org/system/files/usenixsecurity24-liu-dinghao-improving.pdf)
 - [Simple and Precise Static Analysis of Untrusted Linux Kernel Extensions](https://dl.acm.org/doi/10.1145/3314221.3314590)
-- [SEIF: Augmented Symbolic Execution for Information Flow Verification](https://dl.acm.org/doi/pdf/10.1145/3623652.3623666)
 - [The Future of Computing: Logic or Biology](https://www.microsoft.com/en-us/research/uploads/prod/2016/12/The-Future-of-Computing.pdf)
 
 Papers read (or reading):
@@ -23,3 +22,4 @@ Fuzzing](http://wingtecher.com/themes/WingTecherResearch/assets/papers/fse19-lin
 - [A Survey on Theorem Provers in Formal Methods](https://arxiv.org/pdf/1912.03028)
 - [Large Language Models for Code Analysis: Do LLMs Really Do Their Job?](https://www.usenix.org/system/files/usenixsecurity24-fang.pdf)
 - [Model Checking: Algorithmic Verification and Debugging](https://dl.acm.org/doi/pdf/10.1145/1592761.1592781)
+- [SEIF: Augmented Symbolic Execution for Information Flow Verification](https://dl.acm.org/doi/pdf/10.1145/3623652.3623666)
