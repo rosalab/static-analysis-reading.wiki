@@ -10,6 +10,7 @@ List of current papers we are interested in reading:
 - [Improving Indirect-Call Analysis in LLVM with Type and Data-Flow Co-Analysis](https://www.usenix.org/system/files/usenixsecurity24-liu-dinghao-improving.pdf)
 - [Simple and Precise Static Analysis of Untrusted Linux Kernel Extensions](https://dl.acm.org/doi/10.1145/3314221.3314590)
 - [The Future of Computing: Logic or Biology](https://www.microsoft.com/en-us/research/uploads/prod/2016/12/The-Future-of-Computing.pdf)
+- [ReSym: Harnessing LLMs to Recover Variable and Data Structure Symbols from Stripped Binaries](https://www.cs.purdue.edu/homes/lintan/publications/resym-ccs24.pdf)
 
 Papers read (or reading):
 - [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar.pdf)
